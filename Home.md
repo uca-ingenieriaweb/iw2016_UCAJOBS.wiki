@@ -1,7 +1,7 @@
 ## ¡ Bienvenido/a a la wiki de iw2016_UCAJOBS !
 
 ###  [Entregable 1: Plan de Proyecto](https://docs.google.com/document/d/1RRM8fWEgrRIhFdLpgym0AAupvQao5RRxEm-4g1LCmjg)
-### [Entregable 2: Documento de requisitos](https://drive.google.com/drive/folders/0B1Fwyg8GYNTGWklGaGFDVXJDTms)
+### [Entregable 2: Documento de requisitos](https://drive.google.com/open?id=0B3TPtoVqIBe_SFZERFdQb0Jxa3c)
 ### [Entregable 3: Documento de análisis](https://docs.google.com/document/d/1CKJYbZBJTPteYcfDjV9yGvzpE1jQ5840_OZXC5SIFH8)
 ### [Entregable 4: Documento de diseño](https://docs.google.com/document/d/1rEgA0wniXF3iLbnbKv6nx8eoue_Jflx6lGjchCNYLuA)
 ### [Entregable 5: Documento de Implementación](https://docs.google.com/document/d/1amYFvvqxKWmX9DLaRE41mcnKi6zstRGmBNE8ps4D_yY)
